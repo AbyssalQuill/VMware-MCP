@@ -1,0 +1,23 @@
+{
+  "title": "主观题答题纸",
+  "subtitle": "课程名称　　2026年11月30日",
+  "info": [["姓名", "张三"], ["学号", "20250000000"], ["班级", "25数据2"]],
+  "out_docx": "out/answer_sheet_example.docx",
+  "blocks": [
+    {"type": "section", "text": "二、填空题"},
+    {"type": "line", "num": "1", "text": "x′ = (x − μ) / σ"},
+    {"type": "line", "num": "2", "text": "BeautifulSoup(html, 'html.parser')"},
+    {"type": "section", "text": "三、程序设计题"},
+    {"type": "question", "num": "1", "text": "查看目录并确认 Python 版本"},
+    {"type": "hint", "text": "一句话说明思路，不写括号里的废话。"},
+    {"type": "label", "text": "命令"},
+    {"type": "code", "lines": ["# 先看目录", "ls -l /home/hadoop/data/", "python -V"]},
+    {"type": "label", "text": "运行结果"},
+    {"type": "image", "path": "shots/demo_ls.png", "caption": "目录内容和 Python 版本"},
+    {"type": "section", "text": "四、简答题"},
+    {"type": "question", "num": "1", "text": "HTTP 请求过程"},
+    {"type": "item", "prefix": "(1)　", "text": "输入网址：浏览器解析出协议、域名、端口和路径。"},
+    {"type": "item", "prefix": "(2)　", "text": "DNS 解析：把域名换成 IP 地址。"},
+    {"type": "text", "text": "正文段落首行缩进两个字。"}
+  ]
+}

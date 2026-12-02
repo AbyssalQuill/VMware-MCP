@@ -1,0 +1,51 @@
+{
+  "vmrun": "C:\\Program Files (x86)\\VMware\\VMware Workstation\\vmrun.exe",
+  "default_vm": "centos7",
+  "vms": [
+    {
+      "id": "centos7",
+      "name": "CentOS 7 64 位",
+      "vmx": "C:\\Users\\you\\Documents\\Virtual Machines\\CentOS 7 64 位\\CentOS 7 64 位.vmx",
+      "guest_user": "root",
+      "guest_password": "***",
+      "ssh": {
+        "host": "192.168.92.128",
+        "port": 22,
+        "user": "root",
+        "password": "***",
+        "key_file": ""
+      },
+      "display": ":0",
+      "tmux_session": "demo",
+      "guest_os": "linux",
+      "desktop_user": "root"
+    },
+    {
+      "id": "bigdata4",
+      "name": "Bigdata4",
+      "vmx": "D:\\VMs\\Bigdata4\\Bigdata4.vmx",
+      "guest_user": "hadoop",
+      "guest_password": "***",
+      "ssh": {
+        "host": "192.168.92.129",
+        "port": 22,
+        "user": "dblab",
+        "password": "***"
+      },
+      "display": ":0",
+      "tmux_session": "demo"
+    }
+  ],
+  "screenshot": {
+    "target": "auto",
+    "prefer_window": "Xshell",
+    "term_row_px": 34,
+    "term_col_px": 17.1
+  },
+  "docx": {
+    "body_pt": 12,
+    "line_spacing": 1.5,
+    "table": "three-line"
+  },
+  "host_type": "ws"
+}
